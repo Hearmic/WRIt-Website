@@ -127,8 +127,8 @@
   }
  },
  "F": {
-  "retrieved": "2026-12-05",
-  "processed_sha256": "6b758266125591698d2e87f115bbe1669616c41501023c0fa018a44cba353f3d",
+  "retrieved": "2026-12-06",
+  "processed_sha256": "3818880431ee099d9797e3ab57b3e7a0adf69649fc75202bb407a0d5fa9a43ce",
   "raw_files": [
    "daily_shelter_occupancy_latest_day.json",
    "daily_shelter_occupancy_package.json",
@@ -144,8 +144,8 @@
    "flow_latest_month": "2026-10",
    "flow_last_refreshed": "2026-11-16 20:04:46.466977",
    "occupancy_resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
-   "occupancy_date": "2026-12-04",
-   "occupancy_last_refreshed": "2026-12-05 14:23:19.156788"
+   "occupancy_date": "2026-12-05",
+   "occupancy_last_refreshed": "2026-12-06 14:23:14.334676"
   }
  },
  "E": {
