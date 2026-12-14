@@ -1,14 +1,21 @@
 {
  "meta": {
-  "edition": "2025",
-  "release_date": "December 11, 2025",
-  "period": "2025-10",
-  "workbook_url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2025/rmr-canada-2025-en.xlsx?rev=11bbba5e-64a5-4dcd-a81f-7252c2b12537",
+  "edition": "2026",
+  "release_date": "December 8, 2026",
+  "period": "2026-10",
+  "workbook_url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7",
   "sheet": "Table 6.0",
   "table_title": "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres",
   "geography": "Toronto CMA",
   "universe": "Privately initiated apartment structures of three units and over",
   "editions_used": [
+   {
+    "edition": "2026",
+    "published": "December 8, 2026",
+    "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7",
+    "sheet": "Table 6.0",
+    "table_title": "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
+   },
    {
     "edition": "2025",
     "published": "December 11, 2025",
@@ -48,33 +55,33 @@
  "by_size": [
   {
    "size": "Studio",
-   "new_tenant": 1708,
-   "sitting_tenant": 1443,
-   "gap": 265,
+   "new_tenant": 1640,
+   "sitting_tenant": 1428,
+   "gap": 212,
    "quality_new": "a",
    "quality_sitting": "a"
   },
   {
    "size": "1-bedroom",
-   "new_tenant": 2073,
-   "sitting_tenant": 1711,
-   "gap": 362,
+   "new_tenant": 1956,
+   "sitting_tenant": 1701,
+   "gap": 255,
    "quality_new": "a",
    "quality_sitting": "a"
   },
   {
    "size": "2-bedroom",
-   "new_tenant": 2547,
-   "sitting_tenant": 1984,
-   "gap": 563,
+   "new_tenant": 2446,
+   "sitting_tenant": 1989,
+   "gap": 457,
    "quality_new": "a",
    "quality_sitting": "a"
   },
   {
    "size": "3-bedroom+",
-   "new_tenant": 2893,
-   "sitting_tenant": 2263,
-   "gap": 630,
+   "new_tenant": 2943,
+   "sitting_tenant": 2233,
+   "gap": 710,
    "quality_new": "a",
    "quality_sitting": "a"
   }
@@ -108,7 +115,13 @@
    "period": "2025-10",
    "new_tenant": 2547,
    "sitting_tenant": 1984,
-   "edition": "2025"
+   "edition": "2026"
+  },
+  {
+   "period": "2026-10",
+   "new_tenant": 2446,
+   "sitting_tenant": 1989,
+   "edition": "2026"
   }
  ]
 }

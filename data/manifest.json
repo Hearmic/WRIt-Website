@@ -26,29 +26,37 @@
   }
  },
  "B": {
-  "retrieved": "2026-11-14",
-  "processed_sha256": "00502bd7f97fc7f82e3ee27c63fbd5a062175867db2eefba1d73311c8b231d29",
+  "retrieved": "2026-12-14",
+  "processed_sha256": "c176c8f29ffc8227be73b6832373340ee745ea7d97ac091db843a34d0995e33b",
   "raw_files": [
    "cmhc_editions.json",
    "rmr-canada-2022-en.xlsx",
    "rmr-canada-2023-en.xlsx",
    "rmr-canada-2024-en.xlsx",
-   "rmr-canada-2025-en.xlsx"
+   "rmr-canada-2025-en.xlsx",
+   "rmr-canada-2026-en.xlsx"
   ],
   "processed_files": [
    "cmhc_turnover.csv",
    "cmhc_turnover.json"
   ],
   "info": {
-   "edition": "2025",
-   "release_date": "December 11, 2025",
-   "period": "2025-10",
-   "workbook_url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2025/rmr-canada-2025-en.xlsx?rev=11bbba5e-64a5-4dcd-a81f-7252c2b12537",
+   "edition": "2026",
+   "release_date": "December 8, 2026",
+   "period": "2026-10",
+   "workbook_url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7",
    "sheet": "Table 6.0",
    "table_title": "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres",
    "geography": "Toronto CMA",
    "universe": "Privately initiated apartment structures of three units and over",
    "editions_used": [
+    {
+     "edition": "2026",
+     "published": "December 8, 2026",
+     "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7",
+     "sheet": "Table 6.0",
+     "table_title": "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
+    },
     {
      "edition": "2025",
      "published": "December 11, 2025",
@@ -127,8 +135,8 @@
   }
  },
  "F": {
-  "retrieved": "2026-12-13",
-  "processed_sha256": "2478be161e6f579b48f878f5d696e53fb07f1e6fc1069f0e3d0ab44de914ddcd",
+  "retrieved": "2026-12-14",
+  "processed_sha256": "00a143be80faafcfbafc10ad0f651bd0109aaf63568ad3c191a563c3cf2c1013",
   "raw_files": [
    "daily_shelter_occupancy_latest_day.json",
    "daily_shelter_occupancy_package.json",
@@ -144,8 +152,8 @@
    "flow_latest_month": "2026-10",
    "flow_last_refreshed": "2026-11-16 20:04:46.466977",
    "occupancy_resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
-   "occupancy_date": "2026-12-11",
-   "occupancy_last_refreshed": "2026-12-12 14:23:00.930376"
+   "occupancy_date": "2026-12-12",
+   "occupancy_last_refreshed": "2026-12-13 14:23:19.945349"
   }
  },
  "E": {
