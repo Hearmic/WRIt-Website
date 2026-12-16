@@ -1,20 +1,20 @@
 {
  "meta": {
   "occupancy_resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
-  "occupancy_date": "2026-12-14",
-  "occupancy_last_refreshed": "2026-12-15 14:24:34.61343"
+  "occupancy_date": "2026-12-15",
+  "occupancy_last_refreshed": "2026-12-16 14:23:36.997967"
  },
- "date": "2026-12-14",
- "programs": 129,
+ "date": "2026-12-15",
+ "programs": 132,
  "beds": {
-  "occupied": 3645,
-  "actual_capacity": 3882,
-  "pct": 93.9
+  "occupied": 3682,
+  "actual_capacity": 3931,
+  "pct": 93.7
  },
  "rooms": {
-  "occupied": 1908,
-  "actual_capacity": 1925,
-  "pct": 99.1
+  "occupied": 1910,
+  "actual_capacity": 1921,
+  "pct": 99.4
  },
  "combined_pct": 95.6,
  "resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
