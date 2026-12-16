@@ -1,8 +1,8 @@
 {
  "meta": {
   "flow_resource_id": "fb32967d-ee16-4d46-a880-0614c18f2137",
-  "flow_latest_month": "2026-10",
-  "flow_last_refreshed": "2026-11-16 20:04:46.466977"
+  "flow_latest_month": "2026-11",
+  "flow_last_refreshed": "2026-12-15 20:10:07.814399"
  },
  "months": [
   {
@@ -4456,6 +4456,48 @@
    "gender_female": 1135,
    "gender_transgender,non-binary_or_two_spirit": 2,
    "population_group_percentage": "23.7%"
+  },
+  {
+   "month": "2026-11",
+   "population_group": "All Population",
+   "returned_from_housing": 78,
+   "returned_to_shelter": 522,
+   "newly_identified": 515,
+   "moved_to_housing": 368,
+   "became_inactive": 508,
+   "actively_homeless": 8191,
+   "ageunder16": 895,
+   "age16-24": 1115,
+   "age25-34": 1397,
+   "age35-44": 1783,
+   "age45-54": 1281,
+   "age55-64": 1060,
+   "age65over": 660,
+   "gender_male": 4893,
+   "gender_female": 3150,
+   "gender_transgender,non-binary_or_two_spirit": 148,
+   "population_group_percentage": "100.0%"
+  },
+  {
+   "month": "2026-11",
+   "population_group": "Families",
+   "returned_from_housing": 10,
+   "returned_to_shelter": 5,
+   "newly_identified": 68,
+   "moved_to_housing": 114,
+   "became_inactive": 56,
+   "actively_homeless": 1809,
+   "ageunder16": 895,
+   "age16-24": 217,
+   "age25-34": 188,
+   "age35-44": 317,
+   "age45-54": 142,
+   "age55-64": 41,
+   "age65over": 9,
+   "gender_male": 742,
+   "gender_female": 1066,
+   "gender_transgender,non-binary_or_two_spirit": 1,
+   "population_group_percentage": "22.1%"
   }
  ]
 }
