@@ -1,22 +1,22 @@
 {
  "meta": {
   "occupancy_resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
-  "occupancy_date": "2026-12-17",
-  "occupancy_last_refreshed": "2026-12-18 14:23:44.89739"
+  "occupancy_date": "2026-12-18",
+  "occupancy_last_refreshed": "2026-12-19 14:23:21.352626"
  },
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "programs": 138,
  "beds": {
-  "occupied": 3875,
-  "actual_capacity": 4271,
-  "pct": 90.7
+  "occupied": 3950,
+  "actual_capacity": 4311,
+  "pct": 91.6
  },
  "rooms": {
-  "occupied": 1917,
-  "actual_capacity": 1930,
-  "pct": 99.3
+  "occupied": 1913,
+  "actual_capacity": 1929,
+  "pct": 99.2
  },
- "combined_pct": 93.4,
+ "combined_pct": 94.0,
  "resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
  "resource_name": "Daily shelter overnight occupancy"
 }
