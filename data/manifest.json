@@ -1,7 +1,7 @@
 {
  "A": {
-  "retrieved": "2026-11-14",
-  "processed_sha256": "b615eb28d0d9f2bcc327968f34e4bf7aea68c43714d44a25e0a61ab735e2c448",
+  "retrieved": "2026-12-21",
+  "processed_sha256": "5a98bb43abcf741013ee2acde50ba2961d8279682f6079e7f3f19478ef55f3a1",
   "raw_files": [
    "46100092-eng.zip",
    "46100092_cube_metadata.json"
@@ -13,10 +13,10 @@
   "info": {
    "product_id": 46100092,
    "title": "Asking rent and paid rent prices, by rental unit type and number of bedrooms, experimental estimates",
-   "release_date": "2026-09-09",
+   "release_date": "2026-12-16",
    "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/46100092-eng.zip",
    "start": "2019-01-01",
-   "end": "2026-04-01",
+   "end": "2026-07-01",
    "geography": "Toronto, Census metropolitan area (CMA)",
    "unit_types": [
     "Apartment - 1 bedroom",
@@ -26,8 +26,8 @@
   }
  },
  "B": {
-  "retrieved": "2026-12-14",
-  "processed_sha256": "c176c8f29ffc8227be73b6832373340ee745ea7d97ac091db843a34d0995e33b",
+  "retrieved": "2026-12-21",
+  "processed_sha256": "7c448f9bcba845d6112c9bf247a43ef22e24f312e0ed9eaa3d2871805cc39832",
   "raw_files": [
    "cmhc_editions.json",
    "rmr-canada-2022-en.xlsx",
@@ -44,7 +44,7 @@
    "edition": "2026",
    "release_date": "December 8, 2026",
    "period": "2026-10",
-   "workbook_url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7",
+   "workbook_url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=8760c37f-ab3a-42ad-b0c4-93b8d0fc07b4",
    "sheet": "Table 6.0",
    "table_title": "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres",
    "geography": "Toronto CMA",
@@ -53,7 +53,7 @@
     {
      "edition": "2026",
      "published": "December 8, 2026",
-     "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7",
+     "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=8760c37f-ab3a-42ad-b0c4-93b8d0fc07b4",
      "sheet": "Table 6.0",
      "table_title": "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
     },
@@ -135,8 +135,8 @@
   }
  },
  "F": {
-  "retrieved": "2026-12-20",
-  "processed_sha256": "8b93ddf1f735a5305453fb4cf18cdae39d1b8e61a4f16def0dcf0e9282f86d34",
+  "retrieved": "2026-12-21",
+  "processed_sha256": "cbb8d4aa598683343ef5e8ef04b74fb979d9f1f986b90ef75947cb69fcf0452d",
   "raw_files": [
    "daily_shelter_occupancy_latest_day.json",
    "daily_shelter_occupancy_package.json",
@@ -152,8 +152,8 @@
    "flow_latest_month": "2026-11",
    "flow_last_refreshed": "2026-12-15 20:10:07.814399",
    "occupancy_resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
-   "occupancy_date": "2026-12-19",
-   "occupancy_last_refreshed": "2026-12-20 14:23:11.950814"
+   "occupancy_date": "2026-12-20",
+   "occupancy_last_refreshed": "2026-12-21 14:23:52.749905"
   }
  },
  "E": {

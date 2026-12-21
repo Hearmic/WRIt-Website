@@ -2,10 +2,10 @@
  "meta": {
   "product_id": 46100092,
   "title": "Asking rent and paid rent prices, by rental unit type and number of bedrooms, experimental estimates",
-  "release_date": "2026-09-09",
+  "release_date": "2026-12-16",
   "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/46100092-eng.zip",
   "start": "2019-01-01",
-  "end": "2026-04-01",
+  "end": "2026-07-01",
   "geography": "Toronto, Census metropolitan area (CMA)",
   "unit_types": [
    "Apartment - 1 bedroom",
@@ -194,6 +194,12 @@
     "quarter": "2026 Q2",
     "asking": 2090,
     "paid": 1840
+   },
+   {
+    "ref_date": "2026-07",
+    "quarter": "2026 Q3",
+    "asking": 2100,
+    "paid": 1830
    }
   ],
   "2br": [
@@ -375,6 +381,12 @@
     "ref_date": "2026-04",
     "quarter": "2026 Q2",
     "asking": 2650,
+    "paid": 2160
+   },
+   {
+    "ref_date": "2026-07",
+    "quarter": "2026 Q3",
+    "asking": 2680,
     "paid": 2160
    }
   ]

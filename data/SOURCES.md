@@ -8,7 +8,7 @@ same numbers leaves the date (and the files) alone. Raw downloads are in `data/r
 
 - Table: "Asking rent and paid rent prices, by rental unit type and number of bedrooms, experimental estimates" (product ID 46100092)
 - Endpoint: `GET https://www150.statcan.gc.ca/t1/wds/rest/getFullTableDownloadCSV/46100092/en` → `https://www150.statcan.gc.ca/n1/tbl/csv/46100092-eng.zip`; release date from `POST .../getCubeMetadata`
-- Latest StatCan release: 2026-09-09 · Retrieved: 2026-11-14
+- Latest StatCan release: 2026-12-16 · Retrieved: 2026-12-21
 - Filters: GEO = "Toronto, Census metropolitan area (CMA)"; Rental unit type = "Apartment - 1 bedroom" and "Apartment - 2 bedrooms"; Estimates = "Average asking rent" and "Average paid rent"; REF_DATE ≥ 2019-01 (quarterly)
 - Paid rent is in this same table (Estimates = "Average paid rent"), so no second table is needed. The Daily of Sept 9, 2026 (https://www150.statcan.gc.ca/n1/daily-quotidien/260909/dq260909c-eng.htm) quotes the same Q2 2026 Toronto figures.
 - Raw: `data/raw/46100092-eng.zip`, `data/raw/46100092_cube_metadata.json` · Processed: `statcan_rents.csv`, `statcan_rents.json`
@@ -19,12 +19,12 @@ same numbers leaves the date (and the files) alone. Raw downloads are in `data/r
 - Page: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/rental-market/rental-market-report-data-tables
 - The page's geography/edition dropdown calls `GET https://www.cmhc-schl.gc.ca/api/Sitecore/PubsAndReports/GetEditionList` and `GetFileDetails` (cityId = Canada). Table 6.0 is only in the Canada ("all centres") workbook; the Toronto workbook has turnover *rates* but not these rents.
 - Workbooks used (every edition that has the table):
-  - 2026 edition (published December 8, 2026): https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=774dffe1-0e22-4e16-8ad0-acd5d57ad6c7 — sheet `Table 6.0`, "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
+  - 2026 edition (published December 8, 2026): https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-canada-2026-en.xlsx?rev=8760c37f-ab3a-42ad-b0c4-93b8d0fc07b4 — sheet `Table 6.0`, "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
   - 2025 edition (published December 11, 2025): https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2025/rmr-canada-2025-en.xlsx?rev=11bbba5e-64a5-4dcd-a81f-7252c2b12537 — sheet `Table 6.0`, "6.0 Average Rent for Turnover and Non-turnover Units  Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
   - 2024 edition (published December 17, 2024): https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2024/rmr-canada-2024-en.xlsx?rev=7dcf3c22-1bec-47b5-a8f6-90d3d7a0cfea — sheet `Table 6.0`, "6.0 Average Rent and Average Change in Rent for Turnover and Non-turnover Units, Two Bedrooms Only   Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
   - 2023 edition (published January 31, 2024): https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2023/rmr-canada-2023-en.xlsx?rev=1a17baec-1321-4187-942b-847eef396682 — sheet `Table 6.0`, "6.0 Average Rent and Average Change in Rent for Turnover and Non-turnover Units, Two Bedrooms Only   Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
   - 2022 edition (published January 26, 2023): https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2022/rmr-canada-2022-en.xlsx?rev=f63f0463-58c5-4174-b14d-7acef593127d — sheet `Table 6.0`, "6.0 Average Rent and Average Change in Rent for Turnover and Non-turnover Units, Two Bedrooms Only   Privately Initiated Apartment Structures of Three Units and Over - Provinces and Major Centres"
-- Latest edition: 2026, released December 8, 2026, period 2026-10 · Retrieved: 2026-12-14
+- Latest edition: 2026, released December 8, 2026, period 2026-10 · Retrieved: 2026-12-21
 - Filters: row "Toronto CMA"; universe: Privately initiated apartment structures of three units and over. Quality codes kept in the processed file (a Excellent, b Very good, c Good, d Poor (use with caution)).
 - The 2025 edition reports all unit sizes (Oct 2024 and Oct 2025). The 2022–2024 editions report 2-bedroom units only, so the multi-year series (`two_bedroom_series`) is 2-bedroom only, Oct 2021–Oct 2025. Editions without Table 6.0: 2021, 2020, 2019.
 - Raw: `data/raw/rmr-canada-*.xlsx`, `data/raw/cmhc_editions.json` · Processed: `cmhc_turnover.csv`, `cmhc_turnover.json`
@@ -64,8 +64,8 @@ same numbers leaves the date (and the files) alone. Raw downloads are in `data/r
 
 - Base: `https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/`
 - Toronto Shelter System Flow: `datastore_search?resource_id=fb32967d-ee16-4d46-a880-0614c18f2137` (all records, limit 500 + offset). Kept population_group "All Population" and "Families". Latest month: 2026-11; dataset refreshed 2026-12-15 20:10:07.814399.
-- Daily Shelter & Overnight Service Occupancy & Capacity: `package_show?id=daily-shelter-overnight-service-occupancy-capacity` → current-year datastore resource `42714176-4f05-44e6-b157-2b57f29b856a`; records for the latest OCCUPANCY_DATE (2026-12-19). Occupancy % = (sum OCCUPIED_BEDS + sum OCCUPIED_ROOMS) ÷ (sum CAPACITY_ACTUAL_BED + sum CAPACITY_ACTUAL_ROOM); beds and rooms are also reported separately.
-- Retrieved: 2026-12-20 (re-fetched daily)
+- Daily Shelter & Overnight Service Occupancy & Capacity: `package_show?id=daily-shelter-overnight-service-occupancy-capacity` → current-year datastore resource `42714176-4f05-44e6-b157-2b57f29b856a`; records for the latest OCCUPANCY_DATE (2026-12-20). Occupancy % = (sum OCCUPIED_BEDS + sum OCCUPIED_ROOMS) ÷ (sum CAPACITY_ACTUAL_BED + sum CAPACITY_ACTUAL_ROOM); beds and rooms are also reported separately.
+- Retrieved: 2026-12-21 (re-fetched daily)
 - Raw: `data/raw/toronto_shelter_system_flow_pages.json`, `data/raw/daily_shelter_occupancy_latest_day.json`, `data/raw/daily_shelter_occupancy_package.json` · Processed: `shelter_flow.csv`, `shelter_flow.json`, `shelter_occupancy.json`
 - Used by: "Toronto's shelters, updated automatically".
 
